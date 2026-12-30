@@ -1,9 +1,9 @@
 ---
 layout: single
-title: "Teaching & Tutoring"
+title: "HSC & IB Chemistry Tutor, Dulwich Hill & Online"
 permalink: /teaching/
 author_profile: true
-description: "University chemistry teaching, interactive education tools, and private HSC Chemistry, Science Extension, and IB Chemistry tutoring offered by Dr Liam R. J. Scarratt, Sydney."
+description: "Private HSC and IB Chemistry tutoring in Dulwich Hill, Sydney's Inner West, and online, with Dr Liam Scarratt, a university chemistry lecturer with a PhD."
 ---
 
 I currently run the first-year university chemistry courses at **UNSW College** as its lecturer, alongside teaching tutorials and demonstrating for laboratory classes. My teaching practice is informed by my ongoing research into chemistry education and pedagogy, alongside interdisciplinary collaborations with my colleagues at UNSW College.
